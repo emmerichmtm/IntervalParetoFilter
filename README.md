@@ -1,5 +1,7 @@
 # Interval filter for “certainly select / certainly reject” (boxes with objectives + constraints)
 
+https://emmerix.net/2026/01/29/interval-filters-for-pre-selection-in-model-assisted-constrained-pareto-optimization/
+
 This tiny project implements the **interval-filter rules** for pre-selection in a \(\mu+\lambda\) style selection,
 using **axis-aligned confidence boxes** (lower/upper bounds) for **multiobjective minimization** plus
 inequality constraints \(g_j(x)\le 0\).
